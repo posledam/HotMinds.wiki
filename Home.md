@@ -1,9 +1,11 @@
 # References
 
-## [HotMinds.Collections](HotMinds.Collections)
+## [HotMinds.Cryptography](HotMinds.Cryptography)
 
-- [`CommonCollectionExtensions`](HotMinds.Collections#commoncollectionextensions)
-- [`LinqExtensions`](HotMinds.Collections#linqextensions)
+- [`CryptoPasswordGenerator`](HotMinds.Cryptography#cryptopasswordgenerator)
+- [`CryptoRandomNumberGenerator`](HotMinds.Cryptography#cryptorandomnumbergenerator)
+- [`HashStreamWrapper`](HotMinds.Cryptography#hashstreamwrapper)
+- [`HashUtils`](HotMinds.Cryptography#hashutils)
 
 ## [HotMinds.Enums](HotMinds.Enums)
 
@@ -12,14 +14,30 @@
 - [`EnumMetadata<TEnum>`](HotMinds.Enums#enummetadatatenum)
 - [`EnumUtils`](HotMinds.Enums#enumutils)
 
-## [HotMinds.Strings](HotMinds.Strings)
+## [HotMinds.Extensions](HotMinds.Extensions)
 
-- [`CommonStringExtensions`](HotMinds.Strings#commonstringextensions)
-- [`NumberStringExtensions`](HotMinds.Strings#numberstringextensions)
+- [`CommonCollectionExtensions`](HotMinds.Extensions#commoncollectionextensions)
+- [`CommonStringExtensions`](HotMinds.Extensions#commonstringextensions)
+- [`DecimalExtensions`](HotMinds.Extensions#decimalextensions)
+- [`LinqExtensions`](HotMinds.Extensions#linqextensions)
+- [`NumberStringExtensions`](HotMinds.Extensions#numberstringextensions)
+- [`ReaderWriterLockSlimExtensions`](HotMinds.Extensions#readerwriterlockslimextensions)
 
-## [HotMinds.Utils](HotMinds.Utils)
+## [HotMinds.Formatting](HotMinds.Formatting)
 
-- [`CryptoPasswordGenerator`](HotMinds.Utils#cryptopasswordgenerator)
-- [`CryptoRandomNumberGenerator`](HotMinds.Utils#cryptorandomnumbergenerator)
-- [`DecimalExtensions`](HotMinds.Utils#decimalextensions)
+- [`FileSize`](HotMinds.Formatting#filesize)
+- [`FileSizeBinary`](HotMinds.Formatting#filesizebinary)
+- [`FileSizeBinarySuffix`](HotMinds.Formatting#filesizebinarysuffix)
+- [`FileSizeDecimal`](HotMinds.Formatting#filesizedecimal)
+- [`FileSizeDecimalSuffix`](HotMinds.Formatting#filesizedecimalsuffix)
+
+## [HotMinds.Resources](HotMinds.Resources)
+
+- [`Annotations`](HotMinds.Resources#annotations)
+
+## [HotMinds.Threading](HotMinds.Threading)
+
+- [`ReadLockDisposableBlock`](HotMinds.Threading#readlockdisposableblock)
+- [`UpgradeableReadLockDisposableBlock`](HotMinds.Threading#upgradeablereadlockdisposableblock)
+- [`WriteLockDisposableBlock`](HotMinds.Threading#writelockdisposableblock)
 
