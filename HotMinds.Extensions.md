@@ -10,6 +10,10 @@ Static Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `IReadOnlyCollection<T>` | AsReadOnlyCollection(this `IEnumerable<T>` enumerable) |  | 
+| `IReadOnlyCollection<T>` | AsReadOnlyCollectionOrEmpty(this `IEnumerable<T>` enumerable) |  | 
+| `IReadOnlyList<T>` | AsReadOnlyList(this `IEnumerable<T>` enumerable) |  | 
+| `IReadOnlyList<T>` | AsReadOnlyListOrEmpty(this `IEnumerable<T>` enumerable) |  | 
 | `TValue` | GetOrDefault(this `IEnumerable<KeyValuePair<TKey, TValue>>` dictionary, `TKey` key, `TValue` defaultValue = null) |  | 
 | `Boolean` | In(this `T` value, `T[]` source) |  | 
 | `Boolean` | IsEmpty(this `IEnumerable<T>` collection) |  | 
